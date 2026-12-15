@@ -37,6 +37,7 @@ class AwardPlace(enum.Enum):
 
 # Группы (по классам)
 class Groups(enum.Enum):
+    JUNIOR = "1-4"  # Средняя школа
     MIDDLE = "5-8" # Средняя школа
     HIGHER = "9-11" # Старшая школа
     TOTAL = "5-11" # Вся школа
