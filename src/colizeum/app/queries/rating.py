@@ -5,7 +5,9 @@ from colizeum.app.models import Achievement, AwardType, Groups, Participant
 
 
 def get_group_interval(param: int, group: Groups):
-    if group == Groups.MIDDLE:
+    if group == Groups.JUNIOR:
+        return between(param, 1, 4)
+    elif group == Groups.MIDDLE:
         return between(param, 5, 8)
     elif group == Groups.HIGHER:
         return between(param, 9, 11)
