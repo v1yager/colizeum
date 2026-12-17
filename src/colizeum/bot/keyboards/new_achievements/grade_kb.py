@@ -10,7 +10,7 @@ class GradeCallback(CallbackData, prefix="format"):
 
 def build_keyboard_for_grade() -> InlineKeyboardMarkup:
     builder = InlineKeyboardBuilder()
-    for i in range(5, 12):
+    for i in range(1, 12):
         builder.button(text=str(i), callback_data=GradeCallback(grade=i).pack())
 
     builder.adjust(3)
